@@ -29,7 +29,7 @@ services:
       - traefik
 
   mariadb:
-    image: mariadb:10.11
+    image: mariadb:11.8
     restart: unless-stopped
     volumes:
       - /mnt/speed/dbs/mariadb/nextcloud:/var/lib/mysql
@@ -38,6 +38,7 @@ services:
       - MYSQL_DATABASE=nextcloud
       - MYSQL_USER=nextcloud
       - MYSQL_PASSWORD=nextcloud
+      - MARIADB_AUTO_UPGRADE=1
 
   redis:
     image: redis:7-alpine
