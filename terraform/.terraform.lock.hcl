@@ -2,19 +2,19 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/backblaze/b2" {
-  version     = "0.10.0"
-  constraints = "0.10.0"
+  version     = "0.15.0"
+  constraints = "0.15.0"
   hashes = [
-    "h1:1R/GqwgJZz5OkVEVMKVBei1s1t9h2qbMORQYZL6LSjI=",
-    "h1:XopbGPMYulGkGsOipKMYwwiWkL4vfMRQ1gHhH61dFfI=",
-    "h1:e4sWNH6KEXlb7SXKSq3DRuY9StJG6ezZYZqrzLzgO/0=",
-    "h1:sRzbt/unwOqT/uOfKMgHt4+mQnz6fZIWwkO4ix14hPk=",
-    "h1:wb4nrMJMMGmhs+z6WdVVPd9LNRs9wm/uDPf5yRBrnbY=",
-    "zh:03d4ec22a8a47dfc4e1beccd261f37b22113646d246853195fe5d8cb6febf90c",
-    "zh:08c9ea953b3dcb01aeebd372b9bd2c1a6c1f0b996125bde03c094bc5e75fb55b",
-    "zh:4f8589276b11f00feb511bd500e2f02abe41371ce2ab74507dd53a7e1110e944",
-    "zh:8bfcdb1b1cfaa20fa0f717758fca38290e6bd5ff6499ad196dd2f68f95aeab18",
-    "zh:dfac030714a098956d6df3bf6277d08c19b5b037cd7ec30821ec2edb0de49328",
+    "h1:ClnOxc6PabJl1q59IscQAFSxy+B+HFaeftOHb1HDz5k=",
+    "h1:WYkK7vpC7JZR5jI+USqO2nWlKAmLXACqYi3GGlH7Vn0=",
+    "h1:YIc3q5y+h+IkFCcvrzXk1cos387u7mZ1huRzEMo0e14=",
+    "h1:ZlSIuPqeZ7G0O/rVXh4nz8kHksULFy+dKQ/ImOGg/pk=",
+    "h1:aA9MznByesZRd8z7RnovvpvM64jRGzIwocJ7P48xeqg=",
+    "zh:20826788287631b400987053b3bacbc99c98b4db94243c24886d126ec414b756",
+    "zh:43cdb3f18cb82ddb11ed5822b8573f70fd63f471722ff586ee2a519db935faaf",
+    "zh:568b9b62f783635c08c4ea3618c0d72ca9f5064ab9733105afeb041ee5a7ca2d",
+    "zh:9813b4cf57fae9b1664e18fb80e4489e77da923b82a6a7680386d6b0ff6107b5",
+    "zh:da21b1368a767fbfac21544932f1394315f729bf6b065ed3897a14e0282beb35",
   ]
 }
 
