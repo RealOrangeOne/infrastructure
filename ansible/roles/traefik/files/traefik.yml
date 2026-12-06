@@ -68,6 +68,7 @@ certificatesResolvers:
     acme:
       email: "{{ vault_letsencrypt_email }}"
       storage: /etc/traefik/acme.json
+      keyType: EC384
       dnsChallenge:
         provider: desec
         delayBeforeCheck: 120s
@@ -78,6 +79,7 @@ certificatesResolvers:
     acme:
       email: "{{ vault_letsencrypt_email }}"
       storage: /etc/traefik/acme.json
+      keyType: EC384
       httpChallenge:
         entryPoint: web
 
@@ -92,7 +94,11 @@ metrics:
 tls:
   options:
     default:
-      minVersion: VersionTLS12
+      minVersion: VersionTLS13
+      sniStrict: true
+      curvePreferences:
+        - X25519MLKEM768
+        - CurveP384
 
 log:
   level: INFO
