@@ -8,8 +8,6 @@ module.exports = {
   redisUrl: 'redis://redis',
   repositoryCache: 'enabled',
   persistRepoData: true,
-  binarySource: "docker",
-  dockerUser: "{{ docker_user.id }}",
   baseDir: "/mnt/data",
   cacheDir: "/mnt/data/cache"
 };
