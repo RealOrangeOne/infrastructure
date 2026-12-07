@@ -1,7 +1,7 @@
 module.exports = {
   endpoint: 'https://git.theorangeone.net/',
   token: '{{ vault_renovate_gitea_token }}',
-  platform: 'gitea',
+  platform: 'forgejo',
   //dryRun: true,
   autodiscover: true,
   onboarding: false,
@@ -9,5 +9,16 @@ module.exports = {
   repositoryCache: 'enabled',
   persistRepoData: true,
   baseDir: "/mnt/data",
-  cacheDir: "/mnt/data/cache"
+  cacheDir: "/mnt/data/cache",
+  hostRules: [
+    {
+      abortOnError: false,
+      concurrentRequestLimit: 1,
+      maxRetryAfter: 120
+    },
+    {
+      matchHost: "lscr.io",
+      maxRequestsPerSecond: 0.25,  // lscr has a strange rate limit
+    }
+  ]
 };
