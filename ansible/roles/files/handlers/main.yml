@@ -1,0 +1,4 @@
+- name: restart files
+  shell:
+    chdir: /opt/files
+    cmd: "{{ docker_update_command }}"

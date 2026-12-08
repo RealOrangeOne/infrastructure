@@ -1,0 +1,23 @@
+services:
+  files:
+    image: rclone/rclone:latest
+    restart: unless-stopped
+    entrypoint: /etc/files/entrypoint.sh
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.files.rule=Host(`files.jakehoward.tech`)
+      - traefik.http.services.files-files.loadbalancer.server.port=8080
+      - traefik.http.routers.files.middlewares=private-access@file
+    environment:
+      - TZ={{ timezone }}
+      - PUID={{ docker_user.id }}
+    volumes:
+      - "{{ app_data_dir }}/files:/etc/files:ro"
+      - /mnt/tank/files/files/:/srv
+    networks:
+      - default
+      - traefik
+
+networks:
+  traefik:
+    external: true

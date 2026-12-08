@@ -349,6 +349,16 @@ resource "desec_rrset" "jakehowardtech_calendar" {
   ]
 }
 
+resource "desec_rrset" "jakehowardtech_files" {
+  domain  = desec_domain.jakehowardtech.name
+  subname = "files"
+  type    = "CNAME"
+  ttl     = local.dns_ttl_default
+  records = [
+    "${desec_rrset.sys_domain_pve.subname}.${desec_rrset.sys_domain_pve.domain}."
+  ]
+}
+
 resource "desec_rrset" "jakehowardtech_lab" {
   domain  = desec_domain.jakehowardtech.name
   subname = "*.lab"

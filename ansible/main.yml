@@ -80,6 +80,7 @@
     - karakeep
     - hedgedoc
     - davis
+    - files
 
 - hosts: ingress
   roles:
