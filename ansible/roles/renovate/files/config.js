@@ -12,9 +12,10 @@ module.exports = {
   cacheDir: "/mnt/data/cache",
   hostRules: [
     {
-      abortOnError: false,
+      abortOnError: true,
       concurrentRequestLimit: 1,
-      maxRetryAfter: 120
+      maxRetryAfter: 120,
+      enableHttp2: true
     },
     {
       matchHost: "lscr.io",

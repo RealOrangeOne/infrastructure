@@ -6,5 +6,5 @@ curl -fsSL https://github.com/aptible/supercronic/releases/download/v0.2.1/super
 
 chmod +x ~/supercronic
 
-# Ever 2 hours between 08:00 and 23:00
-~/supercronic <(echo "0 8-23/2 * * *" renovate $@)
+# Ever hour (:30) between 08:00 and 23:00
+~/supercronic <(echo "30 8-23 * * *" renovate $@)
