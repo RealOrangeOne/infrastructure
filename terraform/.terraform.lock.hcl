@@ -74,35 +74,35 @@ provider "registry.terraform.io/hashicorp/local" {
 }
 
 provider "registry.terraform.io/hetznercloud/hcloud" {
-  version     = "1.68.0"
-  constraints = "1.68.0"
+  version     = "1.72.0"
+  constraints = "1.72.0"
   hashes = [
-    "h1:226Z1Y5A30w6lKA7/EG6vzPn8inyZ9XYbnmpIzZcA58=",
-    "h1:2MU8gDe67KjqALpvzzRfWONH2c/8djL+yxTnym9/FjY=",
-    "h1:6PW+TynH6Po3bSEZ+3+qSeKN/KvuH3N3fWrm9t8HNcc=",
-    "h1:8zYaD/LRDEAJDwyZx/gbbBL01b9oeGr1mhQeBCNmuhM=",
-    "h1:BrgHGuh9WEMd8CQefgdSqhcePf4CZPdovwlHNdo3h70=",
-    "h1:CPBOIltDqRCFo99PHVgt/8z5r+P3JyyiJygsbIozZC4=",
-    "h1:KOFp1JbzZ6Xj2K80QL7HGJM6oG+oEo7tx3lIx3d5POM=",
-    "h1:KvAWG1HTh3EO8PNymwQQ9+zpAQa3wRvzLvRjRM5jxq4=",
-    "h1:Zxdt/lmDDS+Uty9kViYoYNxYRlC3CUk2v4l3+XPcibo=",
-    "h1:gWVxkXIPIJcwAl74VMTz0hgaiJ/2feZIo4KMRQ+l9io=",
-    "h1:oxpWvl0qfZplr759glEx537EqkkAgtagBtNsI8V13H8=",
-    "h1:vXPWFLMNZzSEutr1Z66zicXVx4QAzUXqm3LCYXQH81U=",
-    "h1:ynTUfNuk5ppK9aniyVQi9HcQ+pdYmoGFX9U2LJgfzd0=",
-    "zh:0c3c2eb5bad6e2853da46dd83ed9c93c547b79f2abe977d492da9cf9d7236a62",
-    "zh:0ccae6bb2daee7c30b55672645b31c50920839a8aadac502d187f105352c1b37",
-    "zh:11559d821030e5f4657b81153419f3c5e4f6389e8cc6f8086db2ebeb7aade6bc",
-    "zh:164012cca257951da2870e9a0a0eb0be2ebde26fd27e30081c8d7e8729467a6e",
-    "zh:1fc7fea548dc8a0211ee832b0f1be489301f431cdfb153effd2fda7f63c02073",
-    "zh:73855025066ec55230559296b5c92d441b1b6dc2ce27a1102ab1e17f60cdcf0e",
-    "zh:78bfcca5d613f3285c2e326e92865d08e24d0574e29201ce9c1df612aa912a10",
-    "zh:84d6972ef2d6e03dc416ab34c8e266e0958ff390c7ad87761180706658b31614",
-    "zh:a04f8e12811e000657151cd6eed5eb80ae1042b8123bfea28343147ceda40f96",
-    "zh:b825f6500592d30004b6de8547ca1fa7841e16da0571cee8a67782cb84ec65cd",
-    "zh:d6bc5f6f27453248889e5df967111a187405f1434175a90221853226d47484af",
-    "zh:e052ad7a40cf1f63588c2b435ce7a9baca5ef0e1f9dcb321a06756eb3d38751a",
-    "zh:ea1497399246a51f16e3ff4a13dfba4c95a49997c2da7850703a086e211b7435",
+    "h1:1/ATN3qyeffQ7eGqiSXI2M6z0wYeqWTMvdB/zi+xZqk=",
+    "h1:3Zyx6KfTJu8bXz0dHSGyxmr+AfAeRzm6lCwtYO19iKI=",
+    "h1:3tSSEOxsYqcltLAENWxDRNNgh6RtBCFCCZeJ53KDWJ8=",
+    "h1:9UFi/ex1A1zBhiDAdHaYpvtjjBZbzGGnalOfIQk4B/Y=",
+    "h1:NuJypc8IrB9NRCKBcG5evnTSoTf1REAiUF2JglmDkxw=",
+    "h1:PjmAaAtS8AKfEG87/RQatQFmeoBfK/VKp+bzoMUEy3Q=",
+    "h1:QfT64cLJrG6K+wP5Tx+sJmflGlEeB05Wzbc8GnwZo8Y=",
+    "h1:cCKunAQVXyNKYUnJNwz+hvIRW+JIzRJWSqVcb8j6xdU=",
+    "h1:jLegy3GwDzc1ond1uBNBgqFeBtxtZbCuBzyb2z0ssVo=",
+    "h1:qHb3+ArDpfMOiTzD6tPSd6VVlvI7NxFSQJiAkZassag=",
+    "h1:tL9S3COYAtdZax+wCye0GVXzzJIet9NCiVlh4XJECDU=",
+    "h1:vHc7zbEuYED/QAikWNhNFeZ+n+37UZLZfepTNLGqot0=",
+    "h1:y5zd9R7tWRPWWkjKY/niIWWuoWKueHvP471t9SacnyQ=",
+    "zh:092d8ae79c4236bcb901dfe3f8c3e13cbdfaddf3bce5117460d454dac2e05514",
+    "zh:156741cb9568fde7be99f9afd30eb0f9f45084d9b3e1e57b6438c4ee5cff8cfb",
+    "zh:20dfaf57c9cd375247c4765dfde272df58d34b48a06b7a644d34ec93f8fb24b2",
+    "zh:312616bb000ebfc029c85a5d5704036c4e98e9b06c57878b9f3a6a81da152c08",
+    "zh:64878339e8f5a0c3295273dab25d59ebbf75225d657f8253afb127c9649d51b4",
+    "zh:9db62f0ae21a7f6e6543e8169d56a67dada0f94da43894294cea816ab112c588",
+    "zh:a27521be4367ec14f1b4fc506231833574bd82c1aa2e1bd8da15a93f908ed789",
+    "zh:aee87ce6eecd9669e48378a9aa15bd208560ee1d755d1d3cd5408e10989b35fe",
+    "zh:b3e0ca7ff95350e94f5f8cd369078c7464d80a209ba90e7e5cc92fd680e38e78",
+    "zh:b8adb4d7b43135b223291898213aad29e6d72d5f2afe35a155495aef2c9e15ef",
+    "zh:ce1b912d435f98a4b70985da6a149e75b484f83a4894fd6996c408f2ef6145d0",
+    "zh:d254349b6048a09237a7adf510caf212e60b18e26ed7a5c17688ff9f7480bd12",
+    "zh:d7d9fdc8ae0df57ef690b2a995b255bb2d27e312b5a10926d0fba9da6911857c",
   ]
 }
 
