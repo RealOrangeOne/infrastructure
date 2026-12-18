@@ -4,8 +4,5 @@
 - name: Install librespeed
   include_tasks: librespeed.yml
 
-- name: Install nextcloud
-  include_tasks: nextcloud.yml
-
 - name: Install whoami
   include_tasks: whoami.yml

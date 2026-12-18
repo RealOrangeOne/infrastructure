@@ -1,5 +1,0 @@
-#!/usr/bin/env bash
-
-set -e
-
-exec docker compose -f /opt/nextcloud/docker-compose.yml exec nextcloud occ "$@"
