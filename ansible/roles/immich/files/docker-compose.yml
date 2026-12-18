@@ -1,12 +1,13 @@
 services:
   immich-server:
     container_name: immich_server
-    image: ghcr.io/immich-app/immich-server:release
+    image: ghcr.io/immich-app/immich-server:v4
     user: "{{ docker_user.id }}"
     volumes:
       - /mnt/tank/files/immich:/usr/src/app/upload
       - /etc/localtime:/etc/localtime:ro
       - /mnt/tank/files/photos:/mnt/photos:ro
+      - /mnt/speed/immich-cache:/cache
     depends_on:
       - redis
       - database
@@ -27,7 +28,7 @@ services:
 
   immich-machine-learning:
     container_name: immich_machine_learning
-    image: ghcr.io/immich-app/immich-machine-learning:release
+    image: ghcr.io/immich-app/immich-machine-learning:v4
     user: "{{ docker_user.id }}"
     volumes:
       - /mnt/scratch/immich-model-cache:/cache
