@@ -21,6 +21,9 @@ services:
       - SMTP_TLS=tls
     volumes:
       - "{{ app_data_dir }}/pocket-id:/app/data"
+    tmpfs:
+      # exec needed for upgrade tool
+      - /app/cache:uid={{ docker_user.id }},exec
     labels:
       - traefik.enable=true
       - traefik.http.routers.pocket-id.rule=Host(`auth.jakehoward.tech`)
