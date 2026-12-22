@@ -15,8 +15,8 @@ resource "b2_bucket" "restic" {
 }
 
 resource "b2_application_key" "restic" {
-  key_name  = "restic"
-  bucket_id = b2_bucket.restic.id
+  key_name   = "restic"
+  bucket_ids = [b2_bucket.restic.id]
   capabilities = [
     "readFiles",
     "deleteFiles",
@@ -34,7 +34,7 @@ resource "b2_application_key" "restic_repos" {
   for_each = toset(["walker", "tang", "casey", "grimes"])
 
   key_name    = "restic-${each.key}"
-  bucket_id   = b2_bucket.restic.id
+  bucket_ids  = [b2_bucket.restic.id]
   name_prefix = "${each.key}/"
   capabilities = [
     "readFiles",
