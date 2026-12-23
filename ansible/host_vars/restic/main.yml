@@ -1,7 +1,9 @@
 restic_backup_locations:
   - /mnt/host/mnt/tank
   - /mnt/host/mnt/speed
+  - /mnt/host/mnt/data
   - /mnt/host/etc/pve
+  - /mnt/host/etc/zfs/keys
   - /mnt/home-assistant
   - /home/rclone/sync
 
