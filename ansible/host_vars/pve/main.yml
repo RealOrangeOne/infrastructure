@@ -19,6 +19,9 @@ sanoid_datasets:
     recursive: true
     process_children_only: true
 
+  data/secure/jellyfin-cache:
+    use_template: scratch
+
   rpool:
     use_template: production
     recursive: true
@@ -48,6 +51,15 @@ sanoid_templates:
     autosnap: true
     autoprune: true
 
+  scratch:
+    frequently: 0
+    hourly: 3
+    daily: 0
+    weekly: 0
+    monthly: 0
+    yearly: 0
+    autosnap: true
+    autoprune: true
 
 # Snapraid
 snapraid_install: false

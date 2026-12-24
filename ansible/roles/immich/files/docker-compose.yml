@@ -7,7 +7,8 @@ services:
       - /mnt/tank/files/immich:/usr/src/app/upload
       - /etc/localtime:/etc/localtime:ro
       - /mnt/tank/files/photos:/mnt/photos:ro
-      - /mnt/speed/immich-cache:/cache
+    tmpfs:
+      - /cache:uid={{ docker_user.id }}
     depends_on:
       - redis
       - database
@@ -48,7 +49,7 @@ services:
     image: redis:7-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/redis/immich:/data
+      - /mnt/data/dbs/redis/immich:/data
 
   database:
     container_name: immich_postgres
@@ -59,7 +60,7 @@ services:
       POSTGRES_DB: immich
       POSTGRES_INITDB_ARGS: --data-checksums
     volumes:
-      - /mnt/speed/dbs/postgres/immich:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/immich:/var/lib/postgresql/data
     restart: unless-stopped
 
   immich-public-proxy:

@@ -13,7 +13,7 @@ services:
     volumes:
       - /mnt/tank/app-data/jellyfin:/config
       - /mnt/bulk/media:/mnt/media
-      - /mnt/speed/jellyfin-cache:/cache
+      - /mnt/data/jellyfin-cache:/cache
     tmpfs:
       - /config/log:uid={{ docker_user.id }}
       - /tmp:uid={{ docker_user.id }}

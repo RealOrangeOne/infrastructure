@@ -28,7 +28,7 @@ services:
     image: pgautoupgrade/pgautoupgrade:17-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/postgres/freshrss:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/freshrss:/var/lib/postgresql/data
     environment:
       - POSTGRES_PASSWORD=freshrss
       - POSTGRES_USER=freshrss

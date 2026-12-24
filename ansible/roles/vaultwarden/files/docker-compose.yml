@@ -41,7 +41,7 @@ services:
     image: pgautoupgrade/pgautoupgrade:17-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/postgres/vaultwarden/:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/vaultwarden/:/var/lib/postgresql/data
     environment:
       - POSTGRES_PASSWORD={{ vaultwarden_database_password }}
       - POSTGRES_USER=vaultwarden

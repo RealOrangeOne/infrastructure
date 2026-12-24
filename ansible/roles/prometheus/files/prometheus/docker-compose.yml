@@ -6,7 +6,7 @@ services:
     volumes:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - ./alert-rules.d:/etc/prometheus/alert-rules.d:ro
-      - /mnt/speed/dbs/prometheus/forrest/:/prometheus/
+      - /mnt/data/dbs/prometheus/forrest/:/prometheus/
     networks:
       - default
       - grafana

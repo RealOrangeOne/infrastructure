@@ -1,6 +1,5 @@
 restic_backup_locations:
   - /mnt/host/mnt/tank
-  - /mnt/host/mnt/speed
   - /mnt/host/mnt/data
   - /mnt/host/etc/pve
   - /mnt/host/etc/zfs/keys
@@ -8,7 +7,6 @@ restic_backup_locations:
   - /home/rclone/sync
 
 restic_backup_excludes:
-  - /mnt/host/mnt/speed/ci-runner-docker
-  - /mnt/host/mnt/speed/jellyfin-cache
+  - /mnt/host/mnt/data/jellyfin-cache
 
 restic_dir: ""

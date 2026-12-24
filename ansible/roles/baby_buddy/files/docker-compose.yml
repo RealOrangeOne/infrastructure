@@ -28,7 +28,7 @@ services:
     image: pgautoupgrade/pgautoupgrade:17-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/postgres/baby-buddy:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/baby-buddy:/var/lib/postgresql/data
     environment:
       - POSTGRES_PASSWORD=baby-buddy
       - POSTGRES_USER=baby-buddy

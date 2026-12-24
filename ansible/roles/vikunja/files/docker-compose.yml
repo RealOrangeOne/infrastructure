@@ -42,7 +42,7 @@ services:
     image: pgautoupgrade/pgautoupgrade:17-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/postgres/vikunja/:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/vikunja/:/var/lib/postgresql/data
     environment:
       - POSTGRES_PASSWORD=vikunja
       - POSTGRES_USER=vikunja
@@ -51,7 +51,7 @@ services:
     image: redis:7-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/redis/vikunja/:/data
+      - /mnt/data/dbs/redis/vikunja/:/data
 
 networks:
   traefik:

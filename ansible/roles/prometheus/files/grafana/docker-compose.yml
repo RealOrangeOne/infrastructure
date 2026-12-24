@@ -39,7 +39,7 @@ services:
     image: pgautoupgrade/pgautoupgrade:17-alpine
     restart: unless-stopped
     volumes:
-      - /mnt/speed/dbs/postgres/grafana/:/var/lib/postgresql/data
+      - /mnt/data/dbs/postgresql/grafana/:/var/lib/postgresql/data
     environment:
       - POSTGRES_PASSWORD=grafana
       - POSTGRES_USER=grafana

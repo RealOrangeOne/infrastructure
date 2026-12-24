@@ -46,7 +46,7 @@ services:
       - MEILI_NO_ANALYTICS=true
       - MEILI_MASTER_KEY={{ vault_meili_master_key }}
     volumes:
-      - /mnt/speed/dbs/meilisearch/karakeep:/meili_data
+      - /mnt/data/dbs/meilisearch/karakeep:/meili_data
 
 networks:
   traefik:
