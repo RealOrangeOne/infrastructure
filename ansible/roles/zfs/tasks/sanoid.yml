@@ -24,7 +24,7 @@
   git:
     repo: https://github.com/jimsalterjrs/sanoid.git
     dest: /opt/sanoid
-    version: v2.1.0
+    version: v2.3.0
 
 - name: Create config directory
   file:

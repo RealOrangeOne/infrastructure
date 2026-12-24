@@ -20,7 +20,7 @@ sanoid_datasets:
     process_children_only: true
 
   data/secure/jellyfin-cache:
-    use_template: scratch
+    use_template: ephemeral
 
   rpool:
     use_template: production
@@ -32,33 +32,27 @@ sanoid_datasets:
 
 sanoid_templates:
   production:
-    frequently: 0
+    frequently: 4
     hourly: 48
     daily: 14
-    weekly: 4
-    monthly: 3
+    weekly: 0
+    monthly: 0
     yearly: 0
     autosnap: true
     autoprune: true
 
   replaceable:
     frequently: 0
-    hourly: 24
+    hourly: 12
     daily: 7
-    weekly: 3
+    weekly: 0
     monthly: 0
     yearly: 0
     autosnap: true
     autoprune: true
 
-  scratch:
-    frequently: 0
-    hourly: 3
-    daily: 0
-    weekly: 0
-    monthly: 0
-    yearly: 0
-    autosnap: true
+  ephemeral:
+    autosnap: false
     autoprune: true
 
 # Snapraid
@@ -75,6 +69,7 @@ snapraid_parity_disks:
 snapraid_content_files:
   - /var/snapraid.content
   - /mnt/tank/files/snapraid.content
+  - /mnt/data/snapraid.content
 
 snapraid_config_excludes:
   - "*.unrecoverable"

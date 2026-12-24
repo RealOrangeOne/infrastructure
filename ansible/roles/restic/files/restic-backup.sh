@@ -4,4 +4,4 @@ set -e
 
 $HOME/backrest.sh --verbose backup --files-from=$HOME/restic-include.txt --exclude-file=$HOME/restic-excludes.txt
 
-$HOME/backrest.sh forget --prune --keep-daily 30 --keep-monthly 3 --group-by host
+$HOME/backrest.sh forget --prune --keep-daily 45 --keep-monthly 4 --group-by host
