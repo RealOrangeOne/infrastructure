@@ -7,12 +7,12 @@ services:
     volumes:
       - /etc/timezone:/etc/timezone:ro
       - /etc/localtime:/etc/localtime:ro
-      - "{{ app_data_dir }}/gitea/data:/var/lib/gitea"
-      - "{{ app_data_dir }}/gitea/config:/var/lib/gitea/custom/conf"
-      - /mnt/tank/files/gitea-repositories/repositories:/mnt/repositories
-      - /mnt/tank/files/gitea-repositories/lfs:/mnt/lfs
-      - /mnt/tank/files/gitea-repositories/archive:/mnt/repo-archive
-      - /mnt/tank/files/forgejo-packages:/mnt/packages
+      - /mnt/data/app-data/forgejo/data:/var/lib/gitea
+      - /mnt/data/app-data/forgejo/config:/var/lib/gitea/custom/conf
+      - /mnt/data/app-data/forgejo/repositories:/mnt/repositories
+      - /mnt/data/app-data/forgejo/lfs:/mnt/lfs
+      - /mnt/data/app-data/forgejo/archive:/mnt/repo-archive
+      - /mnt/data/app-data/forgejo/packages:/mnt/packages
     tmpfs:
       - /var/lib/gitea/tmp
     restart: unless-stopped
