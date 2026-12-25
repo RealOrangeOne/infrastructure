@@ -97,7 +97,6 @@
 - hosts: forrest
   roles:
     - prometheus
-    - uptime_kuma
     - pve_tailscale_route
 
 - hosts: qbittorrent

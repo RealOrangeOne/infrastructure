@@ -229,16 +229,6 @@ resource "desec_rrset" "jakehowardtech_slides" {
   ]
 }
 
-resource "desec_rrset" "jakehowardtech_uptime" {
-  domain  = desec_domain.jakehowardtech.name
-  subname = "uptime"
-  type    = "CNAME"
-  ttl     = local.dns_ttl_default
-  records = [
-    "${desec_rrset.sys_domain_pve.subname}.${desec_rrset.sys_domain_pve.domain}."
-  ]
-}
-
 resource "desec_rrset" "jakehowardtech_baby-buddy" {
   domain  = desec_domain.jakehowardtech.name
   subname = "baby-buddy"

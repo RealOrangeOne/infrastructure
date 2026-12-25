@@ -3,7 +3,6 @@ private_ip: "{{ pve_hosts.docker.ip }}"
 traefik_tls_challenge: true
 traefik_provider_homeassistant: true
 traefik_provider_grafana: true
-traefik_provider_uptime_kuma: true
 
 db_backups_dir: /mnt/tank/files/db-backups
 db_backups_compression: plain
