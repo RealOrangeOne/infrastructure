@@ -17,7 +17,7 @@ services:
       - DISABLE_SIGNUPS=true
       - DISABLE_PASSWORD_AUTH=true
     volumes:
-      - "{{ app_data_dir }}/karakeep:/data"
+      - /mnt/data/app-data/karakeep:/data
     labels:
       - traefik.enable=true
       - traefik.http.routers.karakeep.rule=Host(`karakeep.jakehoward.tech`)

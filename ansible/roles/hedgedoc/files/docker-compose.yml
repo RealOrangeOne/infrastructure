@@ -28,7 +28,7 @@ services:
       - CMD_OAUTH2_SCOPE=openid email profile
       - CMD_OAUTH2_PKCE=true
     volumes:
-      - /mnt/tank/app-data/hedgedoc/uploads:/hedgedoc/public/uploads
+      - /mnt/data/app-data/hedgedoc/uploads:/hedgedoc/public/uploads
     labels:
       - traefik.enable=true
       - traefik.http.routers.hedgedoc.rule=Host(`md.jakehoward.tech`)

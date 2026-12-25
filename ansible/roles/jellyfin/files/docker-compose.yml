@@ -11,7 +11,7 @@ services:
     environment:
       - JELLYFIN_PublishedServerUrl=https://media.jakehoward.tech
     volumes:
-      - /mnt/tank/app-data/jellyfin:/config
+      - /mnt/data/app-data/jellyfin:/config
       - /mnt/bulk/media:/mnt/media
       - /mnt/data/jellyfin-cache:/cache
     tmpfs:

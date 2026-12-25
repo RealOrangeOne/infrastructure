@@ -17,7 +17,7 @@
 - name: Install entrypoint
   template:
     src: files/entrypoint.sh
-    dest: "{{ app_data_dir }}/files/entrypoint.sh"
+    dest: /mnt/data/app-data/files/entrypoint.sh
     mode: "0755"
     owner: "{{ docker_user.name }}"
   notify: restart files
@@ -25,7 +25,7 @@
 - name: Install auth proxy
   template:
     src: files/auth-proxy.py
-    dest: "{{ app_data_dir }}/files/auth-proxy.py"
+    dest: /mnt/data/app-data/files/auth-proxy.py
     mode: "0755"
     owner: "{{ docker_user.name }}"
   notify: restart files

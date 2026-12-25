@@ -4,7 +4,7 @@ services:
     restart: unless-stopped
     user: "{{ docker_user.id }}:{{ docker_user.id }}"
     volumes:
-      - "{{ app_data_dir }}/vaultwarden/:/data"
+      - /mnt/data/app-data/vaultwarden/:/data
     depends_on:
       - db
     dns:

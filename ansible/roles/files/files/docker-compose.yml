@@ -12,7 +12,7 @@ services:
       - TZ={{ timezone }}
       - PUID={{ docker_user.id }}
     volumes:
-      - "{{ app_data_dir }}/files:/etc/files:ro"
+      - /mnt/data/app-data/files:/etc/files:ro
       - /mnt/tank/files/files/:/srv
     networks:
       - default

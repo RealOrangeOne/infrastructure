@@ -24,7 +24,7 @@ services:
       - GF_SMTP_FROM_ADDRESS={{ vault_grafana_from_email }}
       - GF_SMTP_FROM_NAME=grafana
     volumes:
-      - "{{ app_data_dir }}/grafana:/var/lib/grafana"
+      - /mnt/data/app-data/grafana:/var/lib/grafana
     networks:
       - default
       - grafana

@@ -4,8 +4,8 @@ services:
     environment:
       - TZ={{ timezone }}
     volumes:
-      - "{{ app_data_dir }}/privatebin/:/srv/data"
-      - "{{ app_data_dir }}/privatebin/conf.php:/srv/cfg/conf.php:ro"
+      - /mnt/data/app-data/privatebin/:/srv/data
+      - /mnt/data/app-data/privatebin/conf.php:/srv/cfg/conf.php:ro
     restart: unless-stopped
     labels:
       - traefik.enable=true

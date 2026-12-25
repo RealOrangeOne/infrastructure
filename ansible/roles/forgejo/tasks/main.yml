@@ -28,7 +28,7 @@
 - name: Install config file
   template:
     src: files/app.ini
-    dest: "/mnt/data/app-data/forgejo/config/app.ini"
+    dest: /mnt/data/app-data/forgejo/config/app.ini
     mode: "{{ docker_compose_file_mask }}"
     owner: "{{ docker_user.name }}"
   notify: restart gitea
@@ -36,7 +36,7 @@
 - name: Install custom footer
   copy:
     src: files/footer.html
-    dest: "/mnt/data/app-data/forgejo/data/custom/templates/custom/footer.tmpl"
+    dest: /mnt/data/app-data/forgejo/data/custom/templates/custom/footer.tmpl
     owner: "{{ docker_user.name }}"
     mode: "{{ docker_compose_file_mask }}"
   notify: restart gitea

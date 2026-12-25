@@ -16,8 +16,8 @@ services:
       - traefik.http.routers.freshrss.rule=Host(`freshrss.jakehoward.tech`)
       - traefik.http.routers.freshrss.middlewares=tailscale-only@file
     volumes:
-      - "{{ app_data_dir }}/freshrss:/var/www/FreshRSS/data"
-      - ./extensions:/var/www/FreshRSS/extensions
+      - /mnt/data/app-data/freshrss/data:/var/www/FreshRSS/data
+      - /mnt/data/app-data/freshrss/extensions:/var/www/FreshRSS/extensions
     depends_on:
       - db
     networks:

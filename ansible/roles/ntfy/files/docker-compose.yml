@@ -18,7 +18,7 @@ services:
       - NTFY_WEB_PUSH_EMAIL_ADDRESS={{ vault_ntfy_web_push_email }}
     restart: unless-stopped
     volumes:
-      - "{{ app_data_dir }}/ntfy:/etc/ntfy"
+      - /mnt/data/app-data/ntfy:/etc/ntfy
     labels:
       - traefik.enable=true
       - traefik.http.routers.ntfy.rule=Host(`ntfy.jakehoward.tech`)

@@ -29,7 +29,7 @@ services:
       - default
       - traefik
     volumes:
-      - "{{ app_data_dir }}/tandoor/media:/opt/recipes/mediafiles"
+      - /mnt/data/app-data/tandoor/media:/opt/recipes/mediafiles
     tmpfs:
       - /opt/recipes/staticfiles
 

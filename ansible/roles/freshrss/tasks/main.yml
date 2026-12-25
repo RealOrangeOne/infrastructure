@@ -8,14 +8,6 @@
     owner: "{{ docker_user.name }}"
     mode: "{{ docker_compose_directory_mask }}"
 
-- name: Create extensions directory
-  file:
-    path: /opt/freshrss/extensions
-    state: directory
-    owner: www-data
-    mode: "{{ docker_compose_directory_mask }}"
-  register: extensions_dir
-
 - name: Install compose file
   template:
     src: files/docker-compose.yml
@@ -28,7 +20,7 @@
 - name: Install three panes extension
   git:
     repo: https://framagit.org/nicofrand/xextension-threepanesview
-    dest: "{{ extensions_dir.path }}/xextension-threepanesview"
+    dest: /mnt/data/app-data/freshrss/extensions/xextension-threepanesview
     depth: 1
   become: true
   become_user: www-data

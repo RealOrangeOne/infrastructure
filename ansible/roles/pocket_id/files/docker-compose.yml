@@ -20,7 +20,7 @@ services:
       - SMTP_PASSWORD={{ vault_pocket_id_smtp_password }}
       - SMTP_TLS=tls
     volumes:
-      - "{{ app_data_dir }}/pocket-id:/app/data"
+      - /mnt/data/app-data/pocket-id:/app/data
     tmpfs:
       # exec needed for upgrade tool
       - /app/cache:uid={{ docker_user.id }},exec

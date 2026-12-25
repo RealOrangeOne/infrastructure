@@ -11,7 +11,7 @@ services:
     ports:
       - "{{ pve_hosts.forrest.ip }}:3001:3001"
     volumes:
-      - "{{ app_data_dir }}/uptime-kuma:/app/data"
+      - "/mnt/tank/app-data/uptime-kuma:/app/data"
     restart: unless-stopped
 
 networks:

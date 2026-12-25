@@ -30,7 +30,7 @@ services:
       - traefik.http.routers.vikunja.rule=Host(`tasks.jakehoward.tech`)
       - traefik.http.services.vikunja-vikunja.loadbalancer.server.port=3456
     volumes:
-      - /mnt/tank/app-data/vikunja/files:/app/vikunja/files
+      - /mnt/data/app-data/vikunja/files:/app/vikunja/files
     depends_on:
       - db
       - redis

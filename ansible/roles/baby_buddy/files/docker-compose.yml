@@ -17,7 +17,7 @@ services:
       - traefik.http.routers.baby-buddy.rule=Host(`baby-buddy.jakehoward.tech`)
       - traefik.http.routers.baby-buddy.middlewares=tailscale-only@file
     volumes:
-      - "{{ app_data_dir }}/baby-buddy:/config"
+      - /mnt/data/app-data/baby-buddy:/config
     depends_on:
       - db
     networks:
