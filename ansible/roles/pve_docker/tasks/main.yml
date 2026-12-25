@@ -1,6 +1,3 @@
-- name: Install calibre
-  include_tasks: calibre.yml
-
 - name: Install librespeed
   include_tasks: librespeed.yml
 

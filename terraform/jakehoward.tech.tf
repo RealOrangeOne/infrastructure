@@ -83,16 +83,6 @@ resource "desec_rrset" "jakehowardtech_media" {
   ]
 }
 
-resource "desec_rrset" "jakehowardtech_calibre" {
-  domain  = desec_domain.jakehowardtech.name
-  subname = "calibre"
-  type    = "CNAME"
-  ttl     = local.dns_ttl_default
-  records = [
-    "${desec_rrset.sys_domain_pve.subname}.${desec_rrset.sys_domain_pve.domain}."
-  ]
-}
-
 resource "desec_rrset" "jakehowardtech_homeassistant" {
   domain  = desec_domain.jakehowardtech.name
   subname = "homeassistant"
