@@ -3,7 +3,7 @@
     name: "{{ item }}"
   loop:
     - htop
-    - neofetch
+    - fastfetch
     - net-tools
     - pv
     - speedtest-cli
