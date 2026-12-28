@@ -142,3 +142,7 @@
     - bsky
     - mastodon
     - synapse
+
+- hosts: beckman
+  roles:
+    - restic

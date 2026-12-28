@@ -31,7 +31,7 @@ resource "b2_application_key" "restic" {
 }
 
 resource "b2_application_key" "restic_repos" {
-  for_each = toset(["walker", "tang", "casey", "grimes"])
+  for_each = toset(["walker", "tang", "casey", "grimes", "beckman"])
 
   key_name    = "restic-${each.key}"
   bucket_ids  = [b2_bucket.restic.id]
