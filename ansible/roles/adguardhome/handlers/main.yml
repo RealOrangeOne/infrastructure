@@ -4,8 +4,12 @@
     state: restarted
     enabled: true
 
-- name: restart systemd-resolved
+- name: reload systemd
+  systemd_service:
+    daemon_reload: true
+
+- name: restart adguardhome
   service:
-    name: systemd-resolved
+    name: adguardhome
     state: restarted
     enabled: true

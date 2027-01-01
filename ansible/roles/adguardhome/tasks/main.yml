@@ -1,30 +1,24 @@
-- name: Install adguardhome
-  package:
-    name: adguardhome
-
-- name: Disable resolved stub
+- name: Install adguardhome service
   template:
-    src: files/resolved-adguardhome.conf
-    dest: /etc/systemd/resolved.conf.d/adguardhome.conf
-    owner: root
+    src: files/adguardhome.container
+    dest: /etc/containers/systemd/adguardhome.container
     mode: "0644"
-  notify: restart systemd-resolved
+  notify:
+    - reload systemd
+    - restart adguardhome
 
-- name: Use resolved resolv.conf
-  file:
-    src: /run/systemd/resolve/resolv.conf
-    dest: /etc/resolv.conf
-    state: link
-  notify: restart systemd-resolved
-
-- name: Install coredns
-  kewlfft.aur.aur:
-    name: coredns-bin
+- name: Install coredns service
+  template:
+    src: files/coredns.container
+    dest: /etc/containers/systemd/coredns.container
+    mode: "0644"
+  notify:
+    - reload systemd
+    - restart coredns
 
 - name: Install coredns config file
   template:
     src: files/Corefile
     dest: /etc/coredns/Corefile
-    owner: coredns
     mode: "0644"
   notify: restart coredns

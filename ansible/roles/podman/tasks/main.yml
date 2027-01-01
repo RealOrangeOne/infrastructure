@@ -1,0 +1,8 @@
+- name: Install podman
+  package:
+    name: podman
+
+- name: Enable auto update
+  systemd_service:
+    name: podman-auto-update.timer
+    enabled: true

@@ -19,15 +19,15 @@
     rewrite cname exact pve.sys.theorangeone.net. pve.sys.theorangeone.net.
 }
 
-theorangeone.net:53053 {
+theorangeone.net {
     import alias
 }
 
-jakehoward.tech:53053 {
+jakehoward.tech {
     import alias
 }
 
-.:53053 {
+. {
     acl {
         block
     }

@@ -1,0 +1,18 @@
+[Unit]
+Description=Adguard Home
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+ContainerName=adguardhome
+Image=docker.io/adguard/adguardhome:latest
+Network=host
+AutoUpdate=registry
+Volume=/var/lib/adguardhome:/opt/adguardhome/work
+Volume=/etc/adguardhome:/opt/adguardhome/conf
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

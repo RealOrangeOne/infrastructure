@@ -146,3 +146,5 @@
 - hosts: beckman
   roles:
     - restic
+    - podman
+    - adguardhome
